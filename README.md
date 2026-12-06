@@ -20,7 +20,6 @@ natalie = {
     "Year"        : "2nd Year with GPA: 3.7",
     "Languages"   : ["C/C++", "Python", "Java", "C#", "SQL"],
     "Currently"   : ["Exploring AI / ML & LLMs","Web Development"],
-    "Achievements": ["Kaggle 2nd Place: Item Price Prediction"]
 }
 ```
 
@@ -35,7 +34,7 @@ natalie = {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-00979D?style=for-the-badge&logo=javascript&logoColor=white)
 
 **Tools & Platforms**
 
